@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OceanSurvival | Minecraft ocean-only survival server</title>
+  <meta name="description" content="OceanSurvival is an ocean-only Minecraft survival server for Java and Bedrock. Build islands, sail the seas and survive where there is no land.">
+  <meta name="theme-color" content="#061c2c">
+  <link rel="canonical" href="https://oceansurvival.net/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://oceansurvival.net/">
+  <meta property="og:title" content="OceanSurvival: No land. No limits.">
+  <meta property="og:description" content="Ocean-only Minecraft survival. Java: play.oceansurvival.net, Bedrock: bedrock.oceansurvival.net (19132)">
+  <meta property="og:image" content="https://oceansurvival.net/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.png">
+  <link rel="preload" as="image" href="hero.webp">
+  <link rel="preload" as="font" type="font/woff" href="fonts/anton.woff" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="logo" href="#home">OceanSurvival</a>
+  <nav>
+    <a href="#play-styles">Explore</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#join">How to join</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <div class="top-buttons">
+    <a class="btn small gold" href="https://drift-ocean-survival.tebex.store" target="_blank" rel="noopener">Store</a>
+    <a class="btn small" href="https://discord.gg/9SEaSjxTkg" target="_blank" rel="noopener">Discord</a>
+  </div>
+</header>
+
+<main>
+
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1>No land. <br>No limits.</h1>
+      <p>A Minecraft survival server where the whole world is ocean.</p>
+    </div>
+  </section>
+
+  <div class="dock">
+    <div class="joinbox">
+      <div class="tabs" role="tablist" aria-label="Choose your edition">
+        <button role="tab" id="tab-java" aria-controls="panel-java" aria-selected="true">Java</button>
+        <button role="tab" id="tab-bedrock" aria-controls="panel-bedrock" aria-selected="false" tabindex="-1">Bedrock</button>
+      </div>
+
+      <div class="panel" role="tabpanel" id="panel-java" aria-labelledby="tab-java">
+        <div class="address">
+          <span>Server address</span>
+          <strong>play.oceansurvival.net</strong>
+        </div>
+        <button class="btn gold copy" data-copy="play.oceansurvival.net">Copy IP</button>
+      </div>
+
+      <div class="panel" role="tabpanel" id="panel-bedrock" aria-labelledby="tab-bedrock" hidden>
+        <div class="address">
+          <span>Server address</span>
+          <strong>bedrock.oceansurvival.net</strong>
+        </div>
+        <div class="address port">
+          <span>Port</span>
+          <strong>19132</strong>
+        </div>
+        <button class="btn gold copy" data-copy="bedrock.oceansurvival.net">Copy IP</button>
+      </div>
+
+      <div class="status" id="status">
+        <i></i><span id="status-text">Checking the server…</span>
+        <a href="#join">How do I join?</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="play-styles" class="sea wrap">
+    <h2>Minecraft, without the land</h2>
+    <p class="intro">Every island you stand on is one somebody made. There is no set way to play: build, explore, trade or sail.</p>
+    
+    <article class="row">
+      <img src="gallery-base.webp" alt="A player base with bridges, a beacon and a nether portal above a kelp forest" loading="lazy">
+      <div>
+        <h3>Build your own land</h3>
+        <p>You start with almost nothing. Turn a patch of blocks into a home, a farm, a fortress or a whole floating town.</p>
+      </div>
+    </article>
+    <article class="row">
+      <img src="sailing.webp" alt="A player rowing a boat across open ocean" loading="lazy">
+      <div>
+        <h3>Sail until you find your spot</h3>
+        <p>There is water in every direction, so travel is part of survival. Pack supplies, set a course, and meet the neighbours, or stay far away from them. Start a crew, a navy or a trading route.</p>
+      </div>
+    </article>
+    <article class="row">
+      <img src="underwater.webp" alt="A shipwreck on the sea floor with sunlight above" loading="lazy">
+      <div>
+        <h3>Dive for what sank</h3>
+        <p>Shipwrecks, ruins and kelp forests are under your feet. The surface is only half of the world.</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="horizon">
+    <blockquote>The hardest part of survival is finding somewhere to start.</blockquote>
+  </section>
+
+  <section id="gallery" class="deep wrap">
+    <h2>Built by players</h2>
+    <p class="intro">Screenshots from the server. Tap one to see it full size.</p>
+    <div class="mosaic">
+      <a class="shot s-aurora" href="gallery-aurora.webp" data-caption="Northern lights over the dock">
+        <img src="gallery-aurora.webp" alt="A beacon and lit dock under green northern lights" loading="lazy">
+        <span>Northern lights over the dock</span>
+      </a>
+      <a class="shot s-pyramid" href="gallery-pyramid.webp" data-caption="The pyramid">
+        <img src="gallery-pyramid.webp" alt="A giant stone pyramid rising from the sea at sunset" loading="lazy">
+        <span>The pyramid</span>
+      </a>
+      <a class="shot s-milestone" href="gallery-milestone.webp" data-caption="2000">
+        <img src="gallery-milestone.webp" alt="A copper 2000 sign on a stone platform" loading="lazy">
+        <span>2000</span>
+      </a>
+      <a class="shot s-catfarm" href="gallery-catfarm.webp" data-caption="Cat over the bamboo farm">
+        <img src="gallery-catfarm.webp" alt="Cat pixel art floating over a bamboo farm" loading="lazy">
+        <span>Cat over the bamboo farm</span>
+      </a>
+      <a class="shot s-catisland" href="gallery-catisland.webp" data-caption="Island in the fog">
+        <img src="gallery-catisland.webp" alt="A misty island with trees and a floating cat" loading="lazy">
+        <span>Island in the fog</span>
+      </a>
+      <a class="shot s-island" href="island.webp" data-caption="Neighbours across the water">
+        <img src="island.webp" alt="A wooden dock and a floating house at dusk" loading="lazy">
+        <span>Neighbours across the water</span>
+      </a>
+    </div>
+  </section>
+
+  <section id="join" class="trench wrap">
+    <h2>How to join</h2>
+    <div class="guides">
+      <div>
+        <h3>Java Edition</h3>
+        <ol>
+          <li>Open Minecraft and click <b>Multiplayer</b>.</li>
+          <li>Click <b>Add Server</b> and paste <b>play.oceansurvival.net</b>.</li>
+          <li>Click <b>Done</b>, then double-click the server.</li>
+        </ol>
+        <button class="btn gold copy" data-copy="play.oceansurvival.net">Copy Java IP</button>
+      </div>
+      <div>
+        <h3>Bedrock Edition</h3>
+        <ol>
+          <li>Open Minecraft, tap <b>Play</b>, then <b>Servers</b>.</li>
+          <li>Tap <b>Add Server</b>. Enter <b>bedrock.oceansurvival.net</b> and port <b>19132</b>.</li>
+          <li>Save it, then join from your server list.</li>
+        </ol>
+        <button class="btn gold copy" data-copy="bedrock.oceansurvival.net">Copy Bedrock IP</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="trench wrap faq">
+    <h2>Questions</h2>
+    <details>
+      <summary>What is OceanSurvival?</summary>
+      <p>An ocean-only Minecraft survival server. There is no mainland to rely on, so you build, explore and survive on the sea.</p>
+    </details>
+    <details>
+      <summary>What can I build?</summary>
+      <p>Anything you can build in Minecraft: islands, underwater bases, ports, ships, towns and huge ocean projects.</p>
+    </details>
+    <details>
+      <summary>Is it pay-to-win?</summary>
+      <p>No. OceanSurvival is designed around survival gameplay, not selling advantages that decide who wins.</p>
+    </details>
+    <details>
+      <summary>Can I play on Bedrock?</summary>
+      <p>Yes. Use <b>bedrock.oceansurvival.net</b> with port <b>19132</b>.</p>
+    </details>
+  </section>
+
+  <section class="outro">
+    <h2>The ocean is waiting</h2>
+    <p>Grab a boat and find your people.</p>
+    <a class="btn gold" href="#home">Get the server IP</a>
+    <a class="btn" href="https://discord.gg/9SEaSjxTkg" target="_blank" rel="noopener">Join our Discord</a>
+  </section>
+
+</main>
+
+<footer>
+  <span>© 2026 OceanSurvival. Not affiliated with Mojang Studios.</span>
+  <span><a href="https://drift-ocean-survival.tebex.store" target="_blank" rel="noopener">Store</a><a href="https://discord.gg/9SEaSjxTkg" target="_blank" rel="noopener">Discord</a></span>
+</footer>
+
+<div class="mobile-bar">
+  <button class="btn gold copy" data-copy="play.oceansurvival.net">Copy Java IP</button>
+  <button class="btn gold copy" data-copy="bedrock.oceansurvival.net">Copy Bedrock IP</button>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<dialog id="viewer" aria-label="Screenshot">
+  <img alt="">
+  <p></p>
+  <form method="dialog"><button class="btn gold">Close</button></form>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
